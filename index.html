@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A Holy Grail of Monetary Economics</title>
+<meta name="claude:search" content="An illustrated, scrolling history of rules for keeping the value of money constant, told as the quest for a holy grail of monetary economics. A stained-glass rose window leads to nine earlier proposals, most with a portrait, each with a figure, a proposal and a but, and then to Lucas Llach's rule based on CPI-indexed bonds, with a small simulator. Companion site to an academic paper.">
+<meta name="description" content="From medieval abbeys to Fisher, Keynes, Hayek, Friedman and Shiller: the rules proposed to keep the value of money stable, and a new one based on CPI-indexed bonds. By Lucas Llach."><link rel="canonical" href="https://monetarygrail.com/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://monetarygrail.com/"><meta property="og:title" content="A Holy Grail of Monetary Economics"><meta property="og:description" content="From medieval abbeys to Fisher, Keynes, Hayek, Friedman and Shiller: the rules proposed to keep the value of money stable, and a new one based on CPI-indexed bonds. By Lucas Llach."><meta property="og:image" content="https://monetarygrail.com/img/card.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%238f1228'/%3E%3Cpath d='M8 6h16c0 7-2 11-6 12v5c3 0 5 1 5 3H9c0-2 2-3 5-3v-5C10 17 8 13 8 6z' fill='%23ffd257'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,400&family=Grenze+Gotisch:wght@500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#15101c);--ink:light-dark(#1b1522,#f1ecf4);--soft:light-dark(#5d5566,#b9afc2);--red:#8f1228;--blue:#22338f;--gold:#ffd257;--sky:#a9c8ff;--but:light-dark(#b01530,#ff8d9b);--line:light-dark(#d8d2de,#3a3145)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 "Alegreya Sans",Candara,sans-serif;overflow-x:clip}
+h1,h2,.yr{font-family:"Grenze Gotisch","Old English Text MT",Georgia,serif;font-weight:600;line-height:1.02;margin:0;text-wrap:balance}
+p{margin:0 0 .8em;max-width:62ch}a{color:inherit}svg{display:block;width:100%}svg text{font-family:"Alegreya Sans",Candara,sans-serif}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+.hero{background:var(--red);color:#fff;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(20px,4vw,64px);align-items:center;padding:clamp(24px,4vw,56px) max(5vw,16px)}
+.hero h1{font-size:clamp(42px,5.4vw,76px)}.hero .sub{font-size:clamp(22px,2.2vw,30px);line-height:1.2;margin-top:14px;color:var(--gold)}.hero p{font-size:20px;margin-top:20px}.hero small{display:block;font-size:16px;line-height:1.45;margin-top:24px;padding-top:16px;border-top:1px solid #ffffff66}
+.hero svg{max-width:680px;margin:auto}.rose a{cursor:pointer}.rose a .g{transition:fill .2s}.rose a:hover .g,.rose a:focus-visible .g{fill:#3f58d6}
+.rose a:focus-visible{outline:none}.rose a:focus-visible .g{stroke:var(--gold);stroke-width:6}
+@media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="hero"><div>
+<h1>A Holy Grail of Monetary Economics</h1><p class="sub">The quest for a money with stable purchasing power</p>
+<p>For centuries people have looked for a rule that would keep the value of money stable without depending on the judgment of whoever issues it. Each rule below was a serious attempt, and each met an obstacle. The last one is mine.</p>
+<small>Lucas Llach, Universidad Torcuato Di Tella<br>Companion to the paper “An Automatic Monetary Rule: Inflation Stabilization via CPI-Indexed Bonds”</small>
+</div>
+<svg class="rose" id="rose" viewBox="0 0 600 600" role="group" aria-label="Rose window with a chalice at the centre and nine panes, one for each earlier proposal"></svg>
+</header>
+
+<style>
+.ch{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);border-bottom:1px solid var(--line)}
+.tx{padding:clamp(28px,4.5vw,72px) max(5vw,16px);padding-right:clamp(16px,4vw,56px);align-self:center}
+.fig{background:var(--blue);color:#fff;padding:clamp(24px,3.5vw,56px) max(3.5vw,16px);display:flex;flex-direction:column;justify-content:center;gap:16px}
+.ch:nth-of-type(even) .fig{background:var(--red)}
+.yr{font-size:clamp(28px,3vw,38px);color:var(--but)}.tx h2{font-size:clamp(36px,4vw,52px);margin-bottom:20px}
+.hd{display:grid;grid-template-columns:minmax(0,170px) minmax(0,1fr);gap:20px;align-items:center;margin-bottom:20px}.tx .hd h2{margin:0;font-size:clamp(32px,3.4vw,46px)}.por{display:flex;gap:16px;margin-bottom:20px}.hd figure,.por figure{margin:0;flex:0 1 170px}.tx img{display:block;width:100%;height:auto}.hd figcaption,.por figcaption{font-size:15px;color:var(--soft);margin-top:4px}@media(max-width:500px){.hd{grid-template-columns:minmax(0,130px) minmax(0,1fr);gap:16px}}.pic{margin:0 0 20px}.pic svg{max-width:270px}.pic figcaption{font-size:15px;color:var(--soft);margin-top:8px;line-height:1.35}.tx h3{font-size:20px;margin:20px 0 4px}.tx h3.but{color:var(--but)}
+.fig b.t{font-size:20px;line-height:1.25}.fig .n{font-size:15px;line-height:1.4;margin:0;opacity:.9}
+.fig .say{margin:0;font-size:18px;min-height:3em}
+label.r{display:grid;grid-template-columns:minmax(0,1fr) auto;font-size:16px;align-items:end;gap:0 12px}
+label.r output{font-weight:700;font-size:20px;font-variant-numeric:tabular-nums}
+label.r input{grid-column:1/-1;width:100%;height:44px;margin:0;accent-color:var(--gold)}
+@media(max-width:860px){.ch{grid-template-columns:minmax(0,1fr)}.tx{padding:32px max(5vw,16px) 24px}}
+@media(min-width:861px){.ch:nth-of-type(even) .tx{order:2;padding-left:clamp(16px,4vw,56px);padding-right:max(5vw,16px)}}
+</style>
+<main>
+<section class="ch" id="marc"><div class="tx"><figure class="pic"><svg viewBox="0 0 560 250" role="img" aria-label="A monk and a fair banker at a table with a balance, weighing silver">
+<rect width="560" height="250" fill="#22338f"/>
+<path d="M30 250V120A95 95 0 0 1 220 120V250ZM340 250V120A95 95 0 0 1 530 120V250Z" fill="#5f8fe8"/><path d="M30 120A95 95 0 0 1 220 120V146L125 60L30 146ZM340 120A95 95 0 0 1 530 120V146L435 60L340 146Z" fill="#8db4f5"/>
+<path d="M125 25V250M435 25V250M30 146H220M340 146H530" stroke="#22338f" stroke-width="5"/>
+<path d="M52 215C52 150 82 126 125 126C168 126 196 150 200 215Z" fill="#6d4a2f"/><path d="M125 126C168 126 196 150 200 215H150C152 180 146 150 125 126Z" fill="#533620"/>
+<path d="M88 132C92 112 158 112 162 132C156 152 94 152 88 132Z" fill="#7d573a"/>
+<path d="M99 88C99 60 151 60 151 88V104C151 124 139 134 125 134C111 134 99 124 99 104Z" fill="#e7b58d"/><path d="M137 70C147 74 151 80 151 88V104C151 124 139 134 125 134C138 122 142 96 137 70Z" fill="#cf9468"/>
+<path d="M95 98C92 78 98 72 108 74C118 78 132 78 142 74C152 72 158 78 155 98L149 92C146 86 104 86 101 92Z" fill="#4a2f1b"/>
+<path d="M112 101h8M131 101h8" stroke="#3a2413" stroke-width="3" stroke-linecap="round"/><path d="M125 102l-3 11h5M118 121q7 3 14 0" fill="none" stroke="#8a5434" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M362 215C364 156 392 132 435 132C478 132 508 156 510 215Z" fill="#8f1228"/><path d="M435 132C478 132 508 156 510 215H458C462 182 456 154 435 132Z" fill="#6b0c1e"/>
+<path d="M409 96C409 74 461 74 461 96V108C461 128 449 138 435 138C421 138 409 128 409 108Z" fill="#efc29c"/><path d="M448 80C457 84 461 90 461 96V108C461 128 449 138 435 138C448 126 452 104 448 80Z" fill="#d8a077"/>
+<path d="M410 112C414 128 424 130 435 129C446 130 456 128 460 112C464 140 450 154 435 156C420 154 406 140 410 112Z" fill="#5b3a22"/>
+<path d="M394 92C394 84 410 82 435 82C460 82 480 84 480 92C470 99 404 99 394 92ZM406 84C402 58 420 52 440 54C464 54 470 66 464 84Z" fill="#1b1522"/><path d="M462 60C478 44 492 48 498 62C486 60 474 64 464 74Z" fill="#fff"/>
+<path d="M422 105h8M441 105h8" stroke="#3a2413" stroke-width="3" stroke-linecap="round"/><path d="M435 106l-3 11h5" fill="none" stroke="#8a5434" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M412 146L435 162L458 146L462 158L435 176L408 158Z" fill="#fff"/>
+<path d="M0 206H560V250H0Z" fill="#b8741a"/><path d="M0 206H560V215H0Z" fill="#ffb64d"/>
+<path d="M275 78H285V196H308V206H252V196H275Z" fill="#ffd257"/><path d="M285 78V196H308V206H285Z" fill="#c98a1e"/><circle cx="280" cy="74" r="9" fill="#ffd257"/>
+<path d="M208 92Q280 72 352 92" fill="none" stroke="#ffd257" stroke-width="6" stroke-linecap="round"/><path d="M210 92L186 152M210 92L234 152M350 92L326 152M350 92L374 152" stroke="#fff0b5" stroke-width="2"/>
+<path d="M190 151L196 137H224L230 151Z" fill="#e6ebf5"/><path d="M224 137L230 151H214L212 137Z" fill="#a9b4c9"/><path d="M322 151h10v-9h9v-8h18v8h9v9h8Z" fill="#cfd6e4"/><path d="M322 146h54M332 141h36" stroke="#8f9bb3" stroke-width="2"/>
+<path d="M180 151H240C236 170 184 170 180 151ZM320 151H380C376 170 324 170 320 151Z" fill="#ffd257"/>
+<path d="M150 206C140 190 160 180 178 184L188 192L178 200L166 206Z" fill="#e7b58d"/><path d="M118 206C112 184 138 172 160 182L162 206Z" fill="#7d573a"/>
+<path d="M398 206L406 186L452 180L460 206Z" fill="#fff"/><path d="M460 206L452 180L494 186L506 206Z" fill="#dfe5f2"/><path d="M414 191l32-5M411 198l38-4M463 188l26 3M466 196l30 2" stroke="#5d5566" stroke-width="2"/>
+</svg><figcaption>A monk and a fair banker, four centuries apart, weighing instead of counting.</figcaption></figure><div class="yr">1167 and 1535</div><h2>Abbeys and fair bankers</h2>
+<h3>Proposal</h3><p>Do not count in coins, because the prince can lighten them. Count in a weight of metal. The archive of the abbey of Montmartre lists a letter of 1167 for half a mark of silver, “au pois de Boulongne”: a weight, not a number of coins.</p>
+<p>From 1535 the Genoese exchange fairs took the idea further with the écu de marc. No such coin existed. It was a unit of account tied to fine gold, in which bankers kept their books and cleared their debts. From 1552 to 1763 its ratio to the gold scudo stayed at 101 to 100.</p>
+<h3 class="but">But</h3><p>It protects against the mint, not against the metal. When gold or silver becomes cheaper in terms of goods, a debt fixed in marks loses purchasing power with it.</p></div>
+<div class="fig"><b class="t">What an abbey receives when the coin is debased</b><svg id="f1" height="230"></svg>
+<label class="r" for="c1">Fine silver in each coin<output id="o1"></output><input id="c1" type="range" min="0.4" max="1.2" step="0.05" value="0.8"></label>
+<p class="n">Illustrative coin. The rent was agreed when each coin held 1.2 g. Half a mark is about 122 g (Paris mark, 244.75 g).</p></div></section>
+
+<section class="ch" id="fisher"><div class="tx"><div class="por"><figure><img src="img/newcomb.jpg" width="480" height="600" alt="Portrait of Simon Newcomb"><figcaption>Simon Newcomb</figcaption></figure><figure><img src="img/fisher.jpg" width="480" height="600" alt="Portrait of Irving Fisher"><figcaption>Irving Fisher</figcaption></figure></div><div class="yr">1879 and 1913</div><h2>Simon Newcomb, Irving Fisher and the compensated dollar</h2>
+<h3>Proposal</h3><p>Keep the gold standard but let the weight of gold in the dollar vary. When the price index rises, the dollar is redeemed for more gold. When it falls, for less. Fisher called it the compensated dollar.</p>
+<p>Newcomb, an astronomer, had published nearly the same plan in 1879. Fisher found it after his own was in type, gave him the credit, and later dedicated <i>Stabilizing the Dollar</i> to him and to other forerunners, the earliest being John Rooke in 1824.</p>
+<h3 class="but">But</h3><p>The plan works only if the dollar price of gold moves the general price level directly and in proportion. Critics doubted it. The adjustment also follows the index, and Fisher capped it at 1% a month to discourage speculation in gold, so a fast inflation would outrun it.</p></div>
+<div class="fig"><b class="t">Gold behind one dollar</b><svg id="f2" height="260"></svg>
+<label class="r" for="c2">Price index (base year = 100)<output id="o2"></output><input id="c2" type="range" min="70" max="150" step="1" value="125"></label>
+<p class="n">Starting point: 23.22 grains of fine gold, the legal content of the dollar in Fisher’s day.</p></div></section>
+
+<section class="ch" id="keynes"><div class="tx"><div class="hd"><figure><img src="img/keynes.jpg" width="480" height="600" alt="Portrait of J. M. Keynes"><figcaption>J. M. Keynes</figcaption></figure><div><div class="yr">1923</div><h2>John Maynard Keynes</h2></div></div>
+<h3>Proposal</h3><p>A country cannot in general have both stable prices and a stable exchange rate. When world prices are unstable it has to choose, and Keynes chose prices. In the <i>Tract on Monetary Reform</i> his example is India: the rupee rose in the boom of 1920 and fell in the slump of 1921, and the exchange absorbed much of a shock that England took in its prices.</p>
+<h3 class="but">But</h3><p>This is an aim, not a rule. Keynes was open to a policy that in effect tied the currency to the international price of tradable goods, but he did not propose a systematic way to do it. Someone still has to decide how far the exchange should move.</p><p>Even as a rule, it would fix the prices of tradable goods and not the price level. Rents, haircuts and every other non-tradable would remain free to move.</p></div>
+<div class="fig"><b class="t">Indian prices moved less because the rupee moved more</b><svg id="f3" height="330"></svg>
+<p class="n">Average of 1919 = 100. Each column is a peak, a trough or an average, as Keynes tabulated them from the <i>Statist</i>.</p></div></section>
+
+<section class="ch" id="graham"><div class="tx"><div class="por"><figure><img src="img/graham.jpg" width="480" height="600" alt="Portrait of Benjamin Graham"><figcaption>Benjamin Graham</figcaption></figure><figure><img src="img/graham-frank.jpg" width="480" height="600" alt="Portrait of Frank Graham"><figcaption>Frank Graham</figcaption></figure><figure><img src="img/hayek.jpg" width="480" height="600" alt="Portrait of Friedrich Hayek"><figcaption>Friedrich Hayek</figcaption></figure></div><div class="yr">1937 to 1943</div><h2>The Grahams, Hayek and the commodity reserve currency</h2>
+<h3>Proposal</h3><p>Back money with a bundle of goods instead of one metal. The authority buys and sells warehouse certificates for a fixed bundle, 24 commodities in Benjamin Graham’s version, at a fixed price in currency. In a slump goods go into the warehouse and money comes out. In a boom the flow reverses. Friedrich Hayek became an enthusiastic supporter and defended it in 1943, in an article titled “A Commodity Reserve Currency”.</p>
+<h3 class="but">But</h3><p>It stabilizes the price of the bundle, and the bundle contains only goods that can be graded and stored. It also has to hold real stocks of them. Keynes, answering Hayek, objected to an international standard on other grounds: he thought inflation should be left to national policies.</p></div>
+<div class="fig"><b class="t">The warehouse trades the bundle at 100</b><svg id="f4" height="270"></svg>
+<label class="r" for="c4">Market price of the bundle before the authority trades<output id="o4"></output><input id="c4" type="range" min="80" max="120" step="1" value="90"></label>
+<p class="say" id="s4" aria-live="polite"></p></div></section>
+
+<style>.sv{border-collapse:collapse;width:100%;font-size:16px;line-height:1.2}.sv th{font-weight:500;padding:8px 4px;vertical-align:bottom}.sv th:first-child{text-align:left}.sv td{text-align:center;border-top:1px solid #ffffff55;height:48px;padding:0 4px}.sv tbody th{border-top:1px solid #ffffff55;font-weight:700;font-size:18px}.sv i{display:inline-block;width:22px;height:22px;border-radius:50%;border:2px solid #ffffffaa;vertical-align:middle}.sv i.y{background:var(--gold);border-color:var(--gold)}.sv s{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}@media(max-width:500px){.sv{font-size:13px}.sv tbody th{font-size:15px}}</style>
+<section class="ch" id="friedman"><div class="tx"><div class="hd"><figure><img src="img/friedman.jpg" width="480" height="600" alt="Portrait of Milton Friedman"><figcaption>Milton Friedman</figcaption></figure><div><div class="yr">1951</div><h2>Milton Friedman</h2></div></div>
+<h3>Proposal</h3><p>Friedman examined the whole family of commodity standards: one metal, several metals combined (symmetallism, which goes back to Marshall), and the Grahams’ reserve. The ideal would be a currency backed by everything the economy produces, so that the price level itself is what gets fixed.</p>
+<h3 class="but">But</h3><p>To back a currency, a good has to be standardized, traded in broad markets, supplied competitively and storable. Friedman concluded that metals, some metal products and a few standardized manufactures qualify. That is a small part of output, so he rejected these systems. He also considered futures contracts as backing and discarded them, since they would amount to backing money with government debt.</p></div>
+<div class="fig"><b class="t">Which goods could back a currency?</b><table class="sv"><thead><tr><th scope="col">Good</th><th scope="col">Standard</th><th scope="col">Broad market</th><th scope="col">Compe&shy;titive</th><th scope="col">Storable</th></tr></thead><tbody id="f5"></tbody></table>
+<p class="n">Filled circle: passes the test. The examples are an illustration of Friedman’s four conditions, not a table of his.</p></div></section>
+
+<section class="ch" id="barro"><div class="tx"><div class="hd"><figure><img src="img/barro.jpg" width="480" height="600" alt="Portrait of Robert J. Barro"><figcaption>Robert J. Barro</figcaption></figure><div><div class="yr">1979 to 1995</div><h2>Robert J. Barro and the futures market</h2></div></div>
+<h3>Proposal</h3><p>If goods cannot be stored, use contracts on their prices. Barro noted in 1979 that currency could be redeemed in a broad range of price futures at a fixed price, which would stabilize an average of future prices. Scott Sumner and Kevin Dowd turned this into a rule: the central bank buys and sells CPI futures without limit at the target. Anyone who expects higher prices buys, pays in cash, and the money supply shrinks.</p>
+<h3 class="but">But</h3><p>The market has not lasted. CPI futures were relaunched in 2004 and trading ceased, and a plan to restart them in 2014 was cancelled. A contract that exists mainly to bet against a central bank, which commits to making the bet unprofitable, gives few people a reason to trade. Any trading cost also leaves a zone in which nobody corrects a miss.</p></div>
+<div class="fig"><b class="t">CPI futures sold and bought at 100</b><svg id="f6" height="230"></svg>
+<label class="r" for="c6">CPI the market expects<output id="o6"></output><input id="c6" type="range" min="95" max="105" step="0.5" value="103"></label>
+<label class="r" for="d6">Cost of trading one contract<output id="p6"></output><input id="d6" type="range" min="0" max="3" step="0.5" value="1"></label>
+<p class="say" id="s6" aria-live="polite"></p></div></section>
+
+<section class="ch" id="paradox"><div class="tx"><figure class="pic"><svg viewBox="0 0 560 300" role="img" aria-label="The yellow Gadsden flag with a coiled rattlesnake and the words Dont tread on me">
+<rect width="560" height="300" fill="#a9c8ff"/><path d="M0 236C120 214 260 252 400 232C470 222 520 226 560 232V300H0Z" fill="#5f8fe8"/>
+<rect x="62" y="18" width="12" height="282" fill="#6d4a2f"/><rect x="70" y="18" width="4" height="282" fill="#4a2f1b"/><circle cx="68" cy="14" r="10" fill="#ffd257"/>
+<path id="fl" d="M74 34C170 12 250 56 340 38C410 24 460 28 512 40V232C460 220 410 216 340 230C250 248 170 204 74 226Z" fill="#f7c81e"/>
+<path d="M190 27C240 36 285 47 340 38V230C285 240 240 230 190 219Z" fill="#e2ad0c" opacity=".55"/><path d="M430 29C460 29 490 34 512 40V232C490 227 460 222 430 221Z" fill="#e2ad0c" opacity=".55"/>
+<path d="M212 184C240 172 350 176 384 182C392 190 372 197 300 197C240 197 206 194 212 184Z" fill="#4f7a2c"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round"><defs><path id="sn" d="M352 168C384 172 384 188 340 188C290 192 238 188 238 174C238 158 354 162 350 148C348 136 254 146 254 134C254 122 334 130 330 116C326 104 284 114 280 98C276 82 288 72 302 70"/></defs><use href="#sn" stroke="#3a2413" stroke-width="19"/>
+<use href="#sn" stroke="#a8763e" stroke-width="13"/><use href="#sn" stroke="#5b3a22" stroke-width="13" stroke-dasharray="5 15" stroke-linecap="butt"/>
+<path d="M352 168C368 164 378 152 376 134" stroke="#3a2413" stroke-width="10"/><path d="M352 168C368 164 378 152 376 134" stroke="#a8763e" stroke-width="5"/><path d="M376 132V108" stroke="#3a2413" stroke-width="12" stroke-dasharray="1 8"/>
+<path d="M334 70L350 68L358 62M350 68L359 72" stroke="#b01530" stroke-width="3"/></g>
+<path d="M292 60C304 50 330 56 337 66C340 74 326 82 304 82C290 80 284 68 292 60Z" fill="#a8763e" stroke="#3a2413" stroke-width="3"/><circle cx="314" cy="65" r="3.5" fill="#1b1522"/><path d="M310 75H335" stroke="#3a2413" stroke-width="2"/>
+<path id="tp" d="M100 212C180 200 250 232 340 219C410 208 450 210 498 219" fill="none"/><text font-family="Alegreya Sans,Candara,sans-serif" font-size="25" font-weight="700" fill="#1b1522" letter-spacing="2"><textPath href="#tp" startOffset="50%" text-anchor="middle">DONT TREAD ON ME</textPath></text>
+</svg><figcaption>The Gadsden flag of 1775, later a libertarian emblem. The debate belongs to a period of renewed interest in free banking and commodity standards.</figcaption></figure><div class="yr">1980s and 1990s</div><h2>The paradox of indirect convertibility</h2>
+<h3>Proposal</h3><p>Define the dollar as a bundle of goods, but redeem it in something easy to hold, such as gold. The holder of a dollar always receives the amount of gold that buys the bundle at current market prices.</p>
+<h3 class="but">But</h3><p>Suppose goods rise 25%. The bank now gives 1.25 units of gold per dollar, which means selling gold at 80 cents. Nobody pays more than that elsewhere, so the market price of gold falls to 80 cents. At 80 cents, 1.25 units no longer buy the bundle, and the bank must offer 1.56. The target moves each time the bank approaches it.</p>
+<p>Fisher’s plan avoids this because it measures gold at its base-year price. It moves to 1.25 and stays there until the price index moves again.</p></div>
+<div class="fig"><b class="t">Gold the bank must give for one dollar</b><svg id="f7" height="310"></svg>
+<label class="r" for="c7">Adjustments made<output id="o7"></output><input id="c7" type="range" min="1" max="8" step="1" value="4"></label>
+<p class="say" id="s7" aria-live="polite"></p></div></section>
+
+<section class="ch" id="hall"><div class="tx"><div class="hd"><figure><img src="img/hall.jpg" width="480" height="600" alt="Portrait of Robert Hall"><figcaption>Robert Hall</figcaption></figure><div><div class="yr">1997 and 2016</div><h2>Robert Hall</h2></div></div>
+<h3>Proposal</h3><p>Make the unit of money a security designed to be worth exactly the price level. At the end of each period it pays the realized real interest rate multiplied by the current price level. Its present value then always equals the price level, so if prices are quoted in that security, the price level is constant. With Ricardo Reis, Hall later applied the idea to the interest paid on central bank reserves.</p>
+<h3 class="but">But</h3><p>A unit that pays interest is hard to turn into currency. Banknotes would have to earn a positive return, a kind of Gesell money in reverse, or all money would have to be electronic and bear interest.</p></div>
+<div class="fig"><b class="t">What the security pays</b><svg id="f8" height="270"></svg>
+<label class="r" for="c8">Inflation in the period<output id="o8"></output><input id="c8" type="range" min="0" max="20" step="1" value="10"></label>
+<label class="r" for="d8">Nominal interest rate<output id="p8"></output><input id="d8" type="range" min="0" max="25" step="1" value="15"></label>
+<p class="say" id="s8" aria-live="polite"></p></div></section>
+
+<section class="ch" id="shiller"><div class="tx"><div class="hd"><figure><img src="img/shiller.jpg" width="480" height="600" alt="Portrait of Robert Shiller"><figcaption>Robert Shiller</figcaption></figure><div><div class="yr">2009</div><h2>Robert Shiller and Chile’s UF</h2></div></div>
+<h3>Proposal</h3><p>Quote prices in an indexed unit of account. Chile’s Unidad de Fomento is the model: its value in pesos is adjusted every day by the previous month’s inflation, and mortgages, rents and property are quoted in it. Shiller asked what would happen if most prices, or all of them, were.</p>
+<h3 class="but">But</h3><p>The UF needs peso prices to follow. If every price is in UF, this month’s peso inflation is last month’s, carried over by the adjustment, plus any change in UF prices. Past inflation never dies out, and each temporary shock is added to it for good. Since prices rise more easily than they fall, the bias is towards more inflation. Stopping it would take peso monetary policy, which is the discretion the scheme was meant to avoid.</p></div>
+<div class="fig"><b class="t">Monthly peso inflation if every price is quoted in UF</b><svg id="f9" height="290"></svg>
+<label class="r" for="c9">Inflation in the month before the switch<output id="o9"></output><input id="c9" type="range" min="0" max="2" step="0.1" value="0.5"></label>
+<label class="r" for="d9">One-off rise in UF prices in month 8<output id="p9"></output><input id="d9" type="range" min="-1" max="2" step="0.1" value="1"></label>
+<p class="say" id="s9" aria-live="polite"></p></div></section>
+</main>
+
+<style>
+.me{background:var(--red);color:#fff;padding:clamp(36px,5vw,80px) max(5vw,16px)}
+.me h2{font-size:clamp(40px,5vw,64px)}.me .yr{color:var(--gold)}
+.top{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(20px,4vw,64px);align-items:center;max-width:1240px;margin:auto}
+.top p{font-size:20px}.top h3{font-size:22px;margin:24px 0 4px}.how{margin-top:clamp(28px,4vw,56px);padding-top:clamp(24px,3vw,40px);border-top:1px solid #ffffff66;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}.how .t{font-size:20px}.why{margin-top:20px;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}.why p{font-size:18px}.eq{font:italic 600 clamp(40px,6vw,72px)/1 "Alegreya Sans",sans-serif;margin:12px 0 18px}.eq sub{font-size:.5em}
+.sim{background:var(--blue);color:#fff;padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.sim>div{max-width:1240px;margin:auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.9fr);gap:24px clamp(20px,4vw,56px)}
+.sim h2{font-size:clamp(32px,3.6vw,46px);grid-column:1/-1}
+.pre{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}button{font:700 16px "Alegreya Sans",sans-serif;min-height:44px;padding:8px 16px;border:2px solid #fff;background:none;color:#fff;border-radius:4px;cursor:pointer}
+button[aria-pressed=true]{background:#fff;color:var(--blue)}button.go{background:var(--gold);border-color:var(--gold);color:#1b1522}button:hover{border-color:var(--gold)}
+.kp{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:0 0 12px}.kp div{border-top:2px solid #ffffff88;padding-top:6px;font-size:15px;line-height:1.2}.kp b{display:block;font-size:clamp(26px,3vw,38px);line-height:1.1;font-variant-numeric:tabular-nums}
+@media(max-width:860px){.top,.sim>div{grid-template-columns:minmax(0,1fr)}.how,.why{grid-template-columns:minmax(0,1fr)}#cup{max-width:240px;order:-1}.kp{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.end{padding:clamp(32px,4.5vw,72px) max(5vw,16px)}.end>*{max-width:1240px;margin-inline:auto}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px clamp(24px,5vw,72px)}.end h2{font-size:clamp(34px,3.8vw,48px);margin-bottom:16px}.end h2.but{color:var(--but)}.two h3{font-size:20px;margin:12px 0 2px}
+.bar{height:56px;background:var(--blue);color:#fff;display:flex;margin:8px 0}.bar i{background:var(--gold);width:18.6%}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="me" id="rule"><div class="top"><div><div class="yr">2027</div><h2>Money convertible into the shopping cart</h2>
+<h3>Proposal</h3>
+<p>Could there be a warehouse holding the whole shopping cart, every good and service in the consumer basket, so that one unit of money was always worth one unit of the cart? It is impracticable. Haircuts and rents cannot be stored, and many goods spoil or change from year to year.</p>
+<p>But the central bank can make money convertible into <b>the present value of the cart</b>. It does not need the goods. It needs a bond that pays, at a future date, whatever the cart costs on that date. That bond already exists: it is the bond indexed to consumer prices.</p></div>
+<svg id="cup" viewBox="0 0 300 380" role="img" aria-label="A chalice"></svg></div>
+<div class="top how"><div><b class="t">Two bonds, one cart that costs 1 today</b><svg id="f11" height="400"></svg></div>
+<div><h3>With two bonds</h3>
+<p>Take two bonds from the same issuer, with the same maturity. The real bond pays what the cart turns out to cost. The nominal bond pays what the cart should cost if inflation is on target, so its market price, P<sub>N</sub>, is the present value of the cart at its target price. The central bank buys and sells the real bond without limit at that price:</p>
+<div class="eq" aria-label="P R equals P N">P<sub>R</sub> = P<sub>N</sub></div></div></div>
+<div class="top why"><div><h3>Why the cart has to be a future one</h3><p>Today’s prices are already set, and monetary policy acts on prices with a lag. The central bank cannot promise what the cart costs now. It can commit to a price for the cart at the date its policy can reach, and the present value turns that commitment into a price at which it can trade today.</p></div>
+<div><h3>Why this fixes expected inflation</h3><p>At equal prices the two bonds have the same expected return only if the cart is expected to cost its target price. If people expect it to cost more, they buy real bonds from the central bank. Money leaves circulation and interest rates rise until the expectation is back at the target. If they expect it to cost less, they sell real bonds and money expands.</p></div></div>
+</section>
+
+<section class="sim" aria-label="Simulator"><div><h2>How trading by the public brings the cart to its target price</h2>
+<div><div class="pre" id="pre"></div>
+<label class="r" for="t">Inflation target π*<output id="ot"></output><input id="t" type="range" min="0" max="10" step="0.5" value="3"></label>
+<label class="r" for="h">Inflation inertia<output id="oh"></output><input id="h" type="range" min="0" max="20" step="0.5" value="8"></label>
+<label class="r" for="s">Foreseeable demand shock<output id="os"></output><input id="s" type="range" min="-5" max="5" step="0.5" value="0"></label>
+<label class="r" for="b">Sensitivity of inflation to the real rate<output id="ob"></output><input id="b" type="range" min="0.3" max="0.8" step="0.05" value="0.5"></label>
+</div>
+<div><div class="kp"><div><b id="k1"></b>expected inflation</div><div><b id="k2"></b>nominal interest rate</div><div><b id="k3"></b>money in circulation (start = 100)</div><div><b id="k4"></b>real bonds held by the public</div></div>
+<svg id="f10" height="320"></svg>
+<label class="r" for="x">Progress of the trades<output id="ox"></output><input id="x" type="range" min="0" max="100" step="1" value="60"></label>
+<div class="pre"><button class="go" id="go">Run the trades</button><button id="fis" hidden>Issue indexed bonds (fiscal backstop)</button></div>
+<p class="say" id="s10" aria-live="polite"></p>
+<p class="n" style="font-size:15px">Two-period model of Section 3.3 of the paper. Illustrative numbers: equilibrium real rate 2% (0% in the deflation case), interest semi-elasticity of money demand 2, public’s initial stock of real bonds 50.</p></div></div></section>
+
+<section class="end"><h2>What it takes from the earlier attempts, and what it changes</h2><div class="two">
+<div><h3>The instrument exists</h3><p>Many countries already issue inflation-indexed debt. People hold it to hedge, to save over long horizons and as collateral, whether or not a central bank intervenes. CPI futures never had that independent demand.</p></div>
+<div><h3>The intervention price is given</h3><p>The nominal bond of the same issuer and maturity sets it. The central bank has no fee or compensation to adjust.</p></div>
+<div><h3>The whole basket is covered</h3><p>The real bond pays the consumer price index. Nothing has to be stored, and the bundle is not limited to metals or graded commodities.</p></div>
+<div><h3>The scale is that of money, not of debt</h3><p>Intervention is bounded by the changes needed in the monetary base. In the United States the base is about $5.4 trillion, and federal debt held by the public about $29 trillion.</p>
+<div class="bar" role="img" aria-label="Monetary base is about 19 percent of federal debt held by the public"><i></i></div><p style="font-size:15px">Gold: monetary base. Full bar: debt held by the public.</p></div></div></section>
+
+<section class="end" style="border-top:1px solid var(--line)"><h2 class="but">But</h2><div class="two">
+<div><h3>Risk and liquidity premia</h3><p>The rule fixes expected inflation up to the difference between the inflation risk premium and the liquidity premium. In normal times that gap is small, and a central bank that always trades the real bond should itself reduce the liquidity part. If the commitment is not believed, the premium returns as a doubt about the rule.</p></div>
+<div><h3>Deflation</h3><p>If the interest rate needed is below zero, the public sells real bonds until it has none left, and the central bank has nothing more to buy. The way out is fiscal: spending financed with new indexed bonds, agreed in advance as part of the rule.</p></div>
+<div><h3>Countries without indexed debt</h3><p>Several large economies issue little or none, and would have to develop the market first. Countries with a history of high inflation, where the rule would be most useful, often have one already.</p></div>
+<div><h3>Less flexibility</h3><p>A mechanical rule leaves no room for judgment. A one-off jump in prices that is already past does not trigger it, but a supply shock expected to keep pushing prices up does, even when a central bank with discretion would choose to wait. That can be a reasonable price where credibility is the main problem, and not where it is already solved. With high inertia, a fast disinflation also requires very high real rates.</p></div></div></section>
+
+<style>footer{background:var(--red);color:#fff;padding:clamp(32px,4vw,64px) max(5vw,16px)}footer>*{max-width:1240px;margin-inline:auto}footer h2{font-size:34px;margin-bottom:12px}footer p{margin-inline:auto;max-width:1240px}footer ul{columns:2 340px;gap:40px;padding:0;list-style:none;font-size:15px;line-height:1.4}footer li{break-inside:avoid;margin-bottom:8px}</style>
+<footer><h2>The paper</h2><p>Lucas Llach, “An Automatic Monetary Rule: Inflation Stabilization via CPI-Indexed Bonds.” Forthcoming, <i>Journal of Central Banking Theory and Practice</i>, January 2027. Contact: <a href="mailto:lllach@utdt.edu">lllach@utdt.edu</a></p>
+<p style="font-size:15px">The portraits of Newcomb, Fisher, Keynes, the two Grahams, Hayek and Friedman are black-and-white photographs. Their colour was added for this page. Frank Graham’s comes from a halftone print, which was also cleaned and given a plain background.</p><h2 style="margin-top:28px">Sources</h2><ul>
+<li>Barro, R. J. (1979). Money and the price level under the gold standard. <i>Economic Journal</i>.</li>
+<li>Barthélemy, É. de, ed. (1888). <a href="http://elec.enc.sorbonne.fr/cartulaires/Montmartre/0171"><i>Recueil des chartes de l’abbaye royale de Montmartre</i></a>.</li>
+<li>Cowen, T. (1997). Should central banks target CPI futures? <i>JMCB</i>.</li>
+<li>Denzel, M. A. (2025). <a href="https://www.uplopen.com/chapters/10604/files/6d4c3b92-7bca-4dd9-bfc9-63ec609d1ade.pdf">International fairs as money, credit, and exchange markets</a>.</li>
+<li>Dowd, K. (1994). A proposal to end inflation. <i>Economic Journal</i>.</li>
+<li>Felloni, G. (1984). <a href="https://memoriedigitaliliguri.it/Docs/Biblioteca_Digitale/SB/396b22c37e8bbc6c44c30828fc127900/Estratti/4986543ec8f0ffdbeff7bbe4c2fc653b.pdf">Un système monétaire atypique: la monnaie de marc dans les foires de change génoises</a>.</li>
+<li>Fisher, I. (1913). A compensated dollar. <i>QJE</i>.</li>
+<li>Fisher, I. (1914). <a href="https://people.wku.edu/charles.smith/wallace/zFisherI1914.pdf">Objections to a compensated dollar answered</a>.</li>
+<li>Fisher, I. (1920). <a href="https://en.wikisource.org/wiki/Stabilizing_the_Dollar"><i>Stabilizing the Dollar</i></a>.</li>
+<li>Friedman, M. (1951). Commodity-reserve currency. <i>JPE</i>.</li>
+<li>Garrison, R. W., and White, L. H. (1997). Can monetary stabilization policy be improved by CPI futures targeting? <i>JMCB</i>.</li>
+<li>Graham, B. (1937). <i>Storage and Stability</i>.</li>
+<li>Graham, F. D. (1941). Transition to a commodity reserve currency. <i>AER</i>.</li>
+<li>Hall, R. E. (1997). Irving Fisher’s self-stabilizing money. <i>AER</i>.</li>
+<li>Hall, R. E., and Reis, R. (2016). Achieving price stability by manipulating the central bank’s payment on reserves. NBER.</li>
+<li>Hayek, F. A. (1943). A commodity reserve currency. <i>Economic Journal</i>.</li>
+<li>Keynes, J. M. (1923). <a href="https://gutenberg.org/cache/epub/65278/pg65278-images.html"><i>A Tract on Monetary Reform</i></a>.</li>
+<li>Keynes, J. M. (1943). The objective of international price stability. <i>Economic Journal</i>.</li>
+<li>Marshall, A. (1887). Remedies for fluctuations of general prices. <i>Contemporary Review</i>.</li>
+<li>Newcomb, S. (1879). The standard of value. <i>North American Review</i>.</li>
+<li>Patinkin, D. (1996). Indirect convertibility and Irving Fisher’s compensated dollar. <i>JMCB</i>.</li>
+<li>Schnadt, N., and Whittaker, J. (1993). Inflation-proof currency? <i>JMCB</i>.</li>
+<li>Shiller, R. J. (2009). <i>The Case for a Basket</i>. Policy Exchange.</li>
+<li>Sumner, S. (1989, 1995). On futures price targeting. <i>Bulletin of Economic Research</i>; <i>JMCB</i>.</li>
+</ul></footer>
+
+<script>{
+const $=i=>document.getElementById(i),G='#ffd257',S='#a9c8ff',W='#fff';
+const T=(x,y,t,o={})=>`<text x="${x}" y="${y}" fill="${o.c||W}" font-size="${o.s||16}" font-weight="${o.w||400}" text-anchor="${o.a||'start'}" ${o.k?`stroke="${o.k}" stroke-width="6" stroke-linejoin="round" paint-order="stroke"`:''}>${t}</text>`;
+const L=(a,b,c,d,o={})=>`<line x1="${a}" y1="${b}" x2="${c}" y2="${d}" stroke="${o.c||W}" stroke-width="${o.w||1}" ${o.d?`stroke-dasharray="${o.d}"`:''} opacity="${o.o||1}"/>`;
+const R=(x,y,w,h,c=W,e='')=>`<rect x="${x}" y="${y}" width="${Math.max(0,w)}" height="${Math.max(0,h)}" fill="${c}" ${e}/>`;
+const P=(p,c,w=4,d='')=>`<polyline points="${p.map(q=>q.join()).join(' ')}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linejoin="round" stroke-dasharray="${d}"/>`;
+const f=(v,d=1)=>(Math.abs(v)<.5*10**-d?0:v).toFixed(d).replace('-','−'),v=i=>+$(i).value;
+const draws=[],ro=new ResizeObserver(()=>draws.forEach(d=>d()));
+const fig=(id,ins,fn)=>{const e=$(id),d=()=>{e.innerHTML=fn(e.clientWidth||320,+e.getAttribute('height'))};e.setAttribute('role','img');e.setAttribute('aria-label',e.parentNode.querySelector('.t')?.textContent||'Path of expected inflation and the interest rate');draws.push(d);ins.forEach(i=>$(i).addEventListener('input',d));d();ro.observe(e.parentNode)};
+
+/* chalice, 300 x 380 */
+const chalice=`<defs><linearGradient id="au" x1="0" x2="1"><stop offset="0" stop-color="#fff0b5"/><stop offset=".35" stop-color="#ffd257"/><stop offset="1" stop-color="#b8741a"/></linearGradient></defs>
+<ellipse cx="150" cy="352" rx="92" ry="14" fill="#000" opacity=".25"/>
+<path d="M52 60C52 160 92 208 136 218L136 250C136 262 126 268 126 280L126 300C122 326 72 326 66 346Q150 366 234 346C228 326 178 326 174 300L174 280C174 268 164 262 164 250L164 218C208 208 248 160 248 60Z" fill="url(#au)"/>
+<ellipse cx="150" cy="60" rx="98" ry="22" fill="#fff0b5"/><ellipse cx="150" cy="62" rx="88" ry="17" fill="#6b0c1e"/>
+<ellipse cx="150" cy="265" rx="34" ry="15" fill="#ffe08a" stroke="#b8741a" stroke-width="3"/><circle cx="150" cy="265" r="9" fill="#22338f"/>
+<path d="M58 104Q150 140 242 104L238 124Q150 160 62 124Z" fill="#b8741a" opacity=".55"/>${[90,120,150,180,210].map((x,i)=>`<circle cx="${x}" cy="${[127,133,135,133,127][i]}" r="7" fill="${i%2?'#22338f':'#b01530'}" stroke="#fff0b5" stroke-width="2"/>`).join('')}
+<path d="M78 84C84 140 104 176 128 196" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".6"/>`;
+$('cup').innerHTML=chalice;
+
+/* rose window */
+{const pol=(r,a)=>[300+r*Math.sin(a),300-r*Math.cos(a)];
+const em=[ // emblems in a 40-unit box centred on 0
+ '<path d="M-14 12L-9 -8H9L14 12Z"/><circle cy="-13" r="5" fill="none" stroke-width="3" stroke="#ffd257"/>',
+ '<circle r="16"/><circle r="11" fill="none" stroke="#22338f" stroke-width="2"/>',
+ '<path d="M-14 -12H14M-14 -4H14M-10 -12C8 -12 8 4 -10 4L6 17" fill="none" stroke="#ffd257" stroke-width="4"/>',
+ '<path d="M0 17V-6M0 8C-14 6 -14 -4 -12 -8C-4 -6 0 0 0 8C0 0 4 -6 12 -8C14 -4 14 6 0 8M0 -4C-8 -8 -6 -16 0 -19C6 -16 8 -8 0 -4" stroke="#ffd257" stroke-width="2"/>',
+ '<path d="M-20 14L-16 2H-4L0 14ZM2 14L6 2H16L20 14ZM-9 -1L-5 -13H7L11 -1Z"/>',
+ '<path d="M-13 -17H8L14 -11V16H-13Z"/><path d="M-7 -6H8M-7 1H8M-7 8H3" stroke="#22338f" stroke-width="2.5"/>',
+ '<path d="M13 -8A15 15 0 1 0 15 5" fill="none" stroke="#ffd257" stroke-width="4"/><path d="M19 -14L16 0L5 -7Z"/>',
+ '<path d="M-18 -11H18V11H-18Z"/><circle r="6" fill="#22338f"/>',
+ '<path d="M-18 0L0 -17L18 0H13V15H-13V0Z"/><path d="M-4 15V4H4V15" fill="#22338f"/>'];
+const it=[['marc','1167','Abbeys'],['fisher','1913','Fisher'],['keynes','1923','Keynes'],['graham','1937','Grahams'],['friedman','1951','Friedman'],['barro','1979','Barro'],['paradox','1993','Paradox'],['hall','1997','Hall'],['shiller','2009','Shiller']];
+let o='<circle cx="300" cy="300" r="296" fill="#4a0713"/><circle cx="300" cy="300" r="284" fill="#c5284a"/>';
+it.forEach((_,i)=>{const a=(i+.5)*Math.PI*2/9,[x,y]=pol(262,a),[p,q]=pol(150,a),[m,n]=pol(268,a-.12),[k,l]=pol(268,a+.12);o+=`<path d="M${p} ${q}L${m} ${n}L${k} ${l}Z" fill="#ffb64d" stroke="#4a0713" stroke-width="6" stroke-linejoin="round"/>`});
+it.forEach(([id,y,n],i)=>{const [x,z]=pol(212,i*Math.PI*2/9);o+=`<a href="#${id}" aria-label="${n}, ${y}"><circle class="g" cx="${x}" cy="${z}" r="67" fill="${i%2?'#22338f':'#2c46b4'}" stroke="#4a0713" stroke-width="8"/><g transform="translate(${x},${z-31}) scale(.92)" fill="#ffd257" stroke-linecap="round">${em[i]}</g>${T(x,z+16,n,{a:'middle',s:25,w:700})}${T(x,z+40,y,{a:'middle',s:22,c:'#cfe0ff'})}</a>`});
+o+=`<a href="#rule" aria-label="The indexed bond rule"><circle class="g" cx="300" cy="300" r="128" fill="#5f8fe8" stroke="#4a0713" stroke-width="10"/>${Array.from({length:18},(_,i)=>{const a=i*Math.PI/9,[x,y]=pol(122,a);return L(300,300,x,y,{c:'#d9e8ff',w:3,o:.55})}).join('')}<g transform="translate(207,190) scale(.62)">${chalice.replaceAll('au"','au2"').replaceAll('#au)','#au2)')}</g></a>`;
+$('rose').innerHTML=o}
+
+fig('f1',['c1'],(w,h)=>{const g=v('c1'),c=102*g,m=122.4,k=(w-8)/130;$('o1').textContent=f(g,2)+' g';
+ const row=(y,t,x,c2)=>T(0,y,t)+R(0,y+10,x*k,46,c2)+T(x*k>90?x*k-8:x*k+8,y+40,f(x,0)+' g',{s:22,w:700,a:x*k>90?'end':'start',c:x*k>90?'#1b1522':W});
+ return row(18,'Rent of 102 coins',c,S)+row(108,`Rent of half a mark (now ${Math.round(m/g)} coins)`,m,G)+L(m*k,28,m*k,170,{d:'4 4'})+T(m*k,192,'silver agreed',{a:'end'})});
+
+fig('f2',['c2'],(w,h)=>{const p=v('c2'),g=23.22*p/100,r0=62,r=r0*Math.sqrt(p/100),a=w*.26,b=w*.72,y=120,k=Math.min(1,w/440);$('o2').textContent=p;
+ const coin=(x,r,c)=>`<circle cx="${x+4}" cy="${y+6}" r="${r}" fill="#000" opacity=".25"/><circle cx="${x}" cy="${y}" r="${r}" fill="${c}"/><circle cx="${x}" cy="${y}" r="${r*.84}" fill="none" stroke="#a5670f" stroke-width="2"/>`+T(x,y+11*k,'$1',{s:34*k,w:700,a:'middle',c:'#5a3605'});
+ return coin(a,r0*k,'#e8c463')+coin(b,r*k,G)+T(a,226,'Base year',{a:'middle'})+T(a,248,'23.2 grains',{a:'middle',w:700,s:18})+T(b,226,'Now',{a:'middle'})+T(b,248,f(g)+' grains',{a:'middle',w:700,s:18})});
+
+fig('f3',[],(w,h)=>{const X=['1919 average','1920 highest','1921 lowest','1922 average'],D=[['Rupee',[100,152,72,74],W,'7 6'],['English prices',[100,129,65,64],S,''],['Indian prices',[100,112,95,90],G,'']];
+ const x=i=>34+i*(w-34-44)/3,y=q=>18+(160-q)*(h-76)/110;let o='';
+ [60,80,100,120,140,160].forEach(q=>o+=L(30,y(q),w,y(q),{o:q==100?.8:.25})+T(24,y(q)+5,q,{a:'end',s:14}));
+ X.forEach((t,i)=>{const[a,b]=t.split(' ');o+=T(x(i),h-26,a,{a:'middle',s:15})+T(x(i),h-8,b,{a:'middle',s:15})});
+ D.forEach(([n,d,c,s])=>{o+=P(d.map((q,i)=>[x(i),y(q)]),c,n[0]=='I'?6:4,s);d.forEach((q,i)=>{if(i)o+=`<circle cx="${x(i)}" cy="${y(q)}" r="5" fill="${c}"/>`});});
+ const lab=(i,q,t,c,dy,a='start',dx=10)=>T(x(i)+dx,y(q)+dy,t,{c,w:700,s:15,a,k:'#22338f'});
+ return o+lab(1,152,'Rupee in sterling 152',W,-8,'middle',0)+lab(1,129,'English prices 129',S,-6)+lab(1,112,'Indian prices 112',G,48,'middle',0)+lab(2,95,'95',G,-10,'middle',0)+lab(2,65,'65',S,20,'middle',0)+lab(2,72,'72',W,-10,'middle',0)+lab(3,90,'90',G,5)+lab(3,74,'74',W,-2)+lab(3,64,'64',S,10)});
+
+fig('f4',['c4'],(w,h)=>{const p=v('c4'),n=Math.round(12+(100-p)*.6),cw=Math.min(46,(w-20)/8-6),x0=(w-8*(cw+6))/2;$('o4').textContent=p;
+ $('s4').textContent=p<100?'Goods are cheap in the market, so producers deliver bundles to the warehouse at 100. New money enters circulation and the price recovers.':p>100?'Goods are expensive in the market, so buyers take bundles from the warehouse at 100. Money leaves circulation and the price comes down.':'The market price equals the official price. Nobody needs to trade.';
+ let o=`<path d="M${x0-14} 62L${w/2} 8L${w-x0+8} 62Z" fill="#c5284a"/>`+R(x0-8,62,w-2*x0+10,h-100,'#5f0a1a')+T(w/2,48,'Warehouse',{a:'middle',w:700,s:18});
+ for(let i=0;i<24;i++){const c=i%8,r=2-Math.floor(i/8);o+=R(x0+c*(cw+6),76+r*50,cw,42,i<n?G:'none',`stroke="${i<n?G:'#ffffff77'}" stroke-width="2" rx="3"`)}
+ return o+T(w/2,h-10,`${n} bundles in store, each of 24 commodities`,{a:'middle'})});
+
+$('f5').innerHTML=[['Copper',1,1,1,1],['Steel bars',1,1,1,1],['Car',0,1,1,1],['Fresh fish',0,1,1,0],['Haircut',0,0,1,0],['Rent',0,0,1,0],['Surgery',0,0,0,0]].map(([n,...a])=>`<tr><th scope="row">${n}</th>${a.map(q=>`<td><i class="${q?'y':''}"></i><s>${q?'yes':'no'}</s></td>`).join('')}</tr>`).join('');
+
+fig('f6',['c6','d6'],(w,h)=>{const e=v('c6'),c=v('d6'),x=q=>20+(q-95)*(w-40)/10,y=120,gap=e-100,on=Math.abs(gap)>c;$('o6').textContent=f(e);$('p6').textContent='$'+f(c);
+ $('s6').textContent=on?(gap>0?'Speculators buy contracts from the central bank and pay in cash. Money contracts until the expected CPI is back within the cost of trading.':'Speculators sell contracts to the central bank and receive cash. Money expands until the expected CPI is back within the cost of trading.'):gap?`The market expects a miss of ${f(Math.abs(gap))}, but trading on it does not cover the cost. Nothing corrects it.`:'The market expects the target. There is nothing to trade.';
+ let o=R(x(100-c),y-34,x(100+c)-x(100-c),68,'#ffffff2e')+(c?T(x(100),y-46,'no trade',{a:'middle'}):'')+L(20,y,w-20,y,{w:2});
+ for(let q=95;q<=105;q++)o+=L(x(q),y-5,x(q),y+5)+(q%5==0?T(x(q),y+58,q,{a:q==95?'start':q==105?'end':'middle',w:700}):'');
+ const t=on?100+Math.sign(gap)*c:e;if(on)o+=L(x(e),y,x(t),y,{c:G,w:8})+`<path d="M${x(t)} ${y}l${Math.sign(gap)*14} -12v24Z" fill="${G}"/>`;
+ return o+L(x(100),y-34,x(100),y+34,{w:3})+`<circle cx="${x(e)}" cy="${y}" r="11" fill="${on?G:S}" stroke="#4a0713" stroke-width="3"/>`+T(Math.min(w-60,Math.max(60,x(e))),34,`expected ${f(e)}`,{a:'middle',w:700,s:20,c:on?G:S})+T(x(100),y+82,'target price',{a:'middle'})});
+
+fig('f7',['c7'],(w,h)=>{const n=v('c7'),x=i=>34+i*(w-34-60)/8,y=q=>h-34-q*(h-60)/6.4;$('o7').textContent=n;
+ $('s7').textContent=`After ${n} adjustment${n>1?'s':''} gold trades at $${(.8**n).toFixed(2)} and the bundle costs ${(1.25**(n+1)).toFixed(2)} units of gold. The bank has just offered ${(1.25**n).toFixed(2)}.`;
+ let o='';[0,1,2,3,4,5,6].forEach(q=>o+=L(30,y(q),w,y(q),{o:.25})+T(24,y(q)+5,q,{a:'end',s:14}));for(let i=0;i<=8;i++)o+=T(x(i),h-10,i,{a:'middle',s:14});
+ const a=[],b=[];for(let i=0;i<=n;i++){a.push([x(i),y(1.25**i)]);b.push([x(i),y(i?1.25:1)])}
+ o+=P(b,S)+P(a,G,5);a.forEach(q=>o+=`<circle cx="${q[0]}" cy="${q[1]}" r="6" fill="${G}"/>`);
+ return o+T(x(n)+10,y(1.25**n)+(n<2?-10:5),(1.25**n).toFixed(2),{c:G,w:700,s:20})+T(x(n)+10,y(1.25)+20,n>1?'1.25':'',{c:S,w:700,s:18})+T(40,20,'Indirect convertibility',{c:G,w:700,k:'#22338f'})+T(210,20,'Fisher',{c:S,w:700,k:'#22338f'})});
+
+fig('f8',['c8','d8'],(w,h)=>{const p=v('c8'),i=v('d8'),P1=100+p,r=(1+i/100)/(1+p/100)-1,pay=P1*r,b=w/3,y=q=>h-52-q*(h-90)/125;$('o8').textContent=p+'%';$('p8').textContent=i+'%';
+ $('s8').textContent=`Real rate: ${(1+i/100).toFixed(2)} ÷ ${(1+p/100).toFixed(2)} − 1 = ${f(r*100,2)}%. Applied to a price level of ${P1}, the payment is $${f(pay,2)}`+(pay<0?', a charge to the holder.':'.');
+ const B=(k,q,c,t,u)=>{const x=k*b+b*.14,m=k*b+b/2,z=Math.max(0,q);return R(x,y(z),b*.72,y(0)-y(z)||2,c)+T(m,y(z)-8,'$'+f(q,k==1?2:0),{a:'middle',w:700,s:20})+T(m,h-28,t,{a:'middle',s:15})+T(m,h-10,u,{a:'middle',s:15})};
+ return L(0,y(0),w,y(0))+B(0,P1,S,'Price level','at the end')+B(1,pay,W,'Payment','that period')+B(2,P1,G,'Value of','the security')});
+
+fig('f9',['c9','d9'],(w,h)=>{const g=v('c9'),s=v('d9'),N=24,q=[g];for(let i=1;i<=N;i++)q.push(q[i-1]+(i==8?s:0));$('o9').textContent=f(g)+'%';$('p9').textContent=f(s)+'%';
+ const x=i=>40+i*(w-56)/N,y=z=>h-44-(z+1)*(h-70)/5.2,e=q[N],an=((1+e/100)**12-1)*100;
+ $('s9').textContent=s?`The shock lasted one month. Inflation stays at ${f(e)}% a month, ${f(an)}% a year, with nothing to bring it back.`:`With no shock, the old inflation of ${f(g)}% a month (${f(an)}% a year) simply continues.`;
+ let o='';[-1,0,1,2,3,4].forEach(z=>o+=L(36,y(z),w,y(z),{o:z?.25:.9})+T(30,y(z)+5,f(z,0)+'%',{a:'end',s:14}));[1,8,16,24].forEach(i=>o+=T(x(i),h-22,i,{a:'middle',s:14}));o+=T(w/2,h-3,'months after the switch',{a:'middle',s:15});
+ const a=[];q.forEach((z,i)=>{if(i)a.push([x(i-1),y(z)],[x(i),y(z)])});
+ return o+R(x(7),16,x(8)-x(7),h-60,'#ffffff2e')+T(x(8)+6,30,'shock',{})+P(a,G,5)+T(x(24),y(e)-12,f(e)+'% a month',{a:'end',c:G,w:700,s:18})});
+
+/* the two bonds: payoffs at maturity discounted to the same price today */
+fig('f11',[],(w,h)=>{const K='#8f1228',cart=(x,y,c)=>`<g transform="translate(${x},${y})" fill="none" stroke="${c}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M-46 -34H-34L-20 22H28L38 -20H-30"/><path d="M-26 -4H34M-8 -20L-3 22M14 -20L13 22" stroke-width="3"/><circle cx="-12" cy="36" r="5" fill="${c}"/><circle cx="22" cy="36" r="5" fill="${c}"/></g>`;
+ const a=Math.min(80,w*.2),b=w-Math.min(100,w*.27),m=(a+b)/2;
+ const row=(y,c,n,p,q)=>T(a,y+66,n,{a:'middle',w:700,c})+T(a,y+88,'price '+p,{a:'middle',c})+`<rect x="${a-46}" y="${y-34}" width="92" height="72" rx="4" fill="${c}"/>`+T(a,y+11,p,{a:'middle',s:30,w:700,c:'#1b1522'})
+  +`<path d="M${b-62} ${y}H${a+66}" stroke="${c}" stroke-width="4" stroke-dasharray="8 7"/><path d="M${a+54} ${y}l16 -10v20Z" fill="${c}"/>`+T(m,y-14,w<460?'discounted':'discounted to today',{a:'middle',s:15,k:K})
+  +cart(b,y,c)+T(b,y+66,q[0],{a:'middle',w:700,c})+T(b,y+88,q[1],{a:'middle',c});
+ const tsp=s=>s.replace(/P([RN])/g,'P<tspan font-size=".65em" dy=".25em">$1</tspan><tspan dy="-.18em">&#8203;</tspan>');
+ return T(a,24,'Today',{a:'middle',s:18,w:700})+T(b,24,'At maturity',{a:'middle',s:18,w:700})+tsp(row(90,G,'Real bond','PR',['Actual cost','1 + π']))
+  +T(a,222,'=',{a:'middle',s:44,w:700})+tsp(row(290,S,'Nominal bond','PN',['Target cost','1 + π*']))});
+
+/* the rule. pi_e = [h+s-b(i-rr)]/(1-b);  i* = [h+s+b rr-(1-b)t]/b */
+let rr=2,fiscal=0,raf=0,cur=0;const A=2,B0=50;
+const pre=[['High inertia',3,8,0,.5,2],['Inflationary shock',3,3,2,.5,2],['Weak demand',3,3,-1,.5,2],['Deflation trap',3,0,-2,.5,0]];
+$('pre').innerHTML=pre.map((p,i)=>`<button id="p${i}" aria-pressed="${!i}">${p[0]}</button>`).join('');
+const solve=()=>{const t=v('t'),h=v('h'),b=v('b'),s0=v('s'),i0=Math.max(0,h+rr),pe=(i,s)=>(h+s-b*(i-rr))/(1-b),M=i=>100*Math.exp(-A*(i-i0)/100);
+ const need=t*(1-b)-b*rr-h,is=s=>(h+s+b*rr-(1-b)*t)/b;let trap=is(s0)<-1e-9;const s=trap&&fiscal?Math.max(s0,need):s0;
+ let i1=is(s),stuck=i1<-1e-9||M(Math.max(0,i1))-100>B0;if(stuck)i1=Math.max(0,i1,i0-Math.log(1+B0/100)*100/A);
+ const at=x=>{const k=x>=1?1:(1-Math.exp(-4*x))/(1-Math.exp(-4)),i=i0+(i1-i0)*k;let m=M(i);if(stuck)m=100+B0*k;return{i,e:pe(i,s),m,b:B0+100-m}};
+ return{t,h,b,s0,s,i0,i1,is:is(s0),trap,stuck,at}};
+fig('f10',['t','h','s','b','x'],(w,h)=>{const q=solve(),X=v('x')/100,n=q.at(X),z=q.at(1),z0=q.at(0);
+ $('ot').textContent=f(q.t)+'%';$('oh').textContent=f(q.h)+'%';$('os').textContent=f(q.s0);$('ob').textContent=q.b.toFixed(2);$('ox').textContent=v('x')+'%';
+ $('k1').textContent=f(n.e)+'%';$('k2').textContent=f(n.i)+'%';$('k3').textContent=f(n.m,0);$('k4').textContent=f(n.b,0);$('fis').hidden=!q.trap;$('fis').textContent=fiscal?'Withdraw the fiscal backstop':'Issue indexed bonds (fiscal backstop)';
+ const d=z0.e-q.t;$('s10').textContent=q.stuck?`Reaching the target would need an interest rate of ${f(q.is)}%. The rate stops at ${f(q.i1)}%, the public sells all its real bonds, and expected inflation stays at ${f(z.e)}%.`:q.trap?`New indexed bonds finance spending until the target can be met at an interest rate of ${f(q.i1)}%.`:Math.abs(d)<.05?'Expected inflation is at the target. The two bonds are equally attractive and nobody needs to trade.':d>0?`Expected inflation starts at ${f(z0.e)}%, above the target. The public buys real bonds from the central bank. Trading stops at an interest rate of ${f(q.i1)}%.`:`Expected inflation starts at ${f(z0.e)}%, below the target. The public sells real bonds to the central bank. Trading stops at an interest rate of ${f(q.i1)}%.`;
+ const all=[z0.e,z.e,z0.i,z.i,q.t,0],lo=Math.min(...all),hi=Math.max(...all,lo+6),sp=hi-lo,x=k=>44+k*(w-60),y=u=>h-34-(u-lo)*(h-70)/sp,st=[1,2,5,10,20,50].find(k=>sp/k<=7);let o='';
+ for(let u=Math.ceil(lo/st)*st;u<=hi+1e-9;u+=st)o+=L(40,y(u),w,y(u),{o:u?.22:.8})+T(34,y(u)+5,f(u,0)+'%',{a:'end',s:14});
+ o+=L(40,y(q.t),w,y(q.t),{w:2,d:'8 6'})+T(w-2,y(q.t)+(z0.e>=q.t?18:-8),'target',{a:'end',w:700});
+ const E=[],I=[];for(let k=0;k<=60;k++){const a=q.at(k/60);E.push([x(k/60),y(a.e)]);I.push([x(k/60),y(a.i)])}
+ const cut=Math.round(X*60);o+=P(I,S,2,'3 5')+P(E,G,2,'3 5');if(cut)o+=P(I.slice(0,cut+1),S,5)+P(E.slice(0,cut+1),G,6);
+ const c=(u,k)=>`<circle cx="${x(X)}" cy="${y(u)}" r="8" fill="${k}" stroke="#22338f" stroke-width="3"/>`;o+=c(n.i,S)+c(n.e,G);
+ return o+T(44,16,'Interest rate',{c:S,w:700})+T(150,16,'Expected inflation',{c:G,w:700})+T(44,h-8,'start',{s:15})+T(w-2,h-8,'trades completed',{a:'end',s:15})});
+const redraw=()=>$('x').dispatchEvent(new Event('input'));
+const stop=()=>cancelAnimationFrame(raf);
+const run=()=>{stop();if(matchMedia('(prefers-reduced-motion:reduce)').matches){$('x').value=100;return redraw()}const t0=performance.now(),k=t=>{const p=Math.min(1,Math.max(0,(t-t0)/3500));$('x').value=Math.round(p*100);redraw();if(p<1)raf=requestAnimationFrame(k)};raf=requestAnimationFrame(k)};
+const mark=i=>pre.forEach((_,k)=>$('p'+k).setAttribute('aria-pressed',k==i));
+pre.forEach((p,i)=>$('p'+i).onclick=()=>{['t','h','s','b'].forEach((k,j)=>$(k).value=p[j+1]);rr=p[5];fiscal=0;mark(i);run()});
+['t','h','s','b'].forEach(k=>$(k).addEventListener('input',()=>{mark(-1);fiscal=0;redraw()}));
+$('x').addEventListener('pointerdown',stop);$('go').onclick=run;$('fis').onclick=()=>{fiscal=1-fiscal;run()};
+document.fonts?.ready.then(()=>draws.forEach(d=>d()));
+}</script></body></html>
