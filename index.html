@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>A Holy Grail of Monetary Economics</title>
-<meta name="claude:search" content="An illustrated, scrolling history of rules for keeping the value of money constant, told as the quest for a holy grail of monetary economics. A stained-glass rose window leads to nine earlier proposals, most with a portrait, each with a figure, a proposal and a but, and then to Lucas Llach's rule based on CPI-indexed bonds, with a small simulator. Companion site to an academic paper.">
+<meta name="claude:search" content="An illustrated, scrolling history of rules for keeping the value of money constant, told as the quest for a holy grail of monetary economics. A stained-glass rose window leads to ten earlier proposals, most with a portrait, each with a figure, a proposal and a but, and then to Lucas Llach's rule based on CPI-indexed bonds, with a small simulator. Companion site to an academic paper.">
 <meta name="description" content="From medieval abbeys to Fisher, Keynes, Hayek, Friedman and Shiller: the rules proposed to keep the value of money stable, and a new one based on CPI-indexed bonds. By Lucas Llach."><link rel="canonical" href="https://monetarygrail.com/">
 <meta property="og:type" content="website"><meta property="og:url" content="https://monetarygrail.com/"><meta property="og:title" content="A Holy Grail of Monetary Economics"><meta property="og:description" content="From medieval abbeys to Fisher, Keynes, Hayek, Friedman and Shiller: the rules proposed to keep the value of money stable, and a new one based on CPI-indexed bonds. By Lucas Llach."><meta property="og:image" content="https://monetarygrail.com/img/card.jpg"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%238f1228'/%3E%3Cpath d='M8 6h16c0 7-2 11-6 12v5c3 0 5 1 5 3H9c0-2 2-3 5-3v-5C10 17 8 13 8 6z' fill='%23ffd257'/%3E%3C/svg%3E">
@@ -30,7 +30,7 @@ p{margin:0 0 .8em;max-width:62ch}a{color:inherit}svg{display:block;width:100%}sv
 <p>For centuries people have looked for a rule that would keep the value of money stable without depending on the judgment of whoever issues it. Each rule below was a serious attempt, and each met an obstacle. The last one is mine.</p>
 <small>Lucas Llach, Universidad Torcuato Di Tella<br>Companion to the paper “An Automatic Monetary Rule: Inflation Stabilization via CPI-Indexed Bonds”</small>
 </div>
-<svg class="rose" id="rose" viewBox="0 0 600 600" role="group" aria-label="Rose window with a chalice at the centre and nine panes, one for each earlier proposal"></svg>
+<svg class="rose" id="rose" viewBox="0 0 600 600" role="group" aria-label="Rose window with a chalice at the centre and ten panes, one for each earlier proposal"></svg>
 </header>
 
 <style>
@@ -78,6 +78,16 @@ label.r input{grid-column:1/-1;width:100%;height:44px;margin:0;accent-color:var(
 <div class="fig"><b class="t">What an abbey receives when the coin is debased</b><svg id="f1" height="230"></svg>
 <label class="r" for="c1">Fine silver in each coin<output id="o1"></output><input id="c1" type="range" min="0.4" max="1.2" step="0.05" value="0.8"></label>
 <p class="n">Illustrative coin. The rent was agreed when each coin held 1.2 g. Half a mark is about 122 g (Paris mark, 244.75 g).</p></div></section>
+
+<section class="ch" id="marshall"><div class="tx"><div class="hd"><figure><img src="img/marshall.jpg" width="480" height="600" alt="Portrait of Alfred Marshall"><figcaption>Alfred Marshall</figcaption></figure><div><div class="yr">1887</div><h2>Alfred Marshall and symmetallism</h2></div></div>
+<h3>Proposal</h3><p>Tie paper money to two metals at once. The government would buy and sell, at a fixed price in currency, a pair of bars: say, 100 grams of gold together with 2,000 grams of silver. The price of one metal in terms of the other stays free, so neither drives the other out, as can happen under bimetallism. Money is then worth an average of the two, which should be steadier than either metal alone. Edgeworth later called it symmetallism.</p>
+<p>In the same article Marshall defended an official unit of constant purchasing power, based on a price index, for those who wanted to use it in contracts.</p>
+<h3 class="but">But</h3><p>It averages the shocks to two metals. It does not remove them. If gold and silver both become scarce, all prices fall. Marshall thought the precious metals could not give a good standard of value, and he preferred the indexed unit to his own pair of bars. He did not press for either.</p></div>
+<div class="fig"><b class="t">Price level under three metallic standards</b><svg id="f12" height="250"></svg>
+<label class="r" for="c12">Change in the value of gold<output id="o12"></output><input id="c12" type="range" min="-40" max="40" step="5" value="30"></label>
+<label class="r" for="d12">Change in the value of silver<output id="p12"></output><input id="d12" type="range" min="-40" max="40" step="5" value="-10"></label>
+<p class="say" id="s12" aria-live="polite"></p>
+<p class="n">Illustrative. Value means purchasing power over goods. The two bars are assumed to be worth the same at the start.</p></div></section>
 
 <section class="ch" id="fisher"><div class="tx"><div class="por"><figure><img src="img/newcomb.jpg" width="480" height="600" alt="Portrait of Simon Newcomb"><figcaption>Simon Newcomb</figcaption></figure><figure><img src="img/fisher.jpg" width="480" height="600" alt="Portrait of Irving Fisher"><figcaption>Irving Fisher</figcaption></figure></div><div class="yr">1879 and 1913</div><h2>Simon Newcomb, Irving Fisher and the compensated dollar</h2>
 <h3>Proposal</h3><p>Keep the gold standard but let the weight of gold in the dollar vary. When the price index rises, the dollar is redeemed for more gold. When it falls, for less. Fisher called it the compensated dollar.</p>
@@ -153,7 +163,7 @@ label.r input{grid-column:1/-1;width:100%;height:44px;margin:0;accent-color:var(
 </main>
 
 <style>
-.me{background:var(--red);color:#fff;padding:clamp(36px,5vw,80px) max(5vw,16px)}
+.me{border-top:8px solid var(--gold);background:var(--red);color:#fff;padding:clamp(36px,5vw,80px) max(5vw,16px)}
 .me h2{font-size:clamp(40px,5vw,64px)}.me .yr{color:var(--gold)}
 .top{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(20px,4vw,64px);align-items:center;max-width:1240px;margin:auto}
 .top p{font-size:20px}.top h3{font-size:22px;margin:24px 0 4px}.how{margin-top:clamp(28px,4vw,56px);padding-top:clamp(24px,3vw,40px);border-top:1px solid #ffffff66;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}.how .t{font-size:20px}.why{margin-top:20px;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}.why p{font-size:18px}.eq{font:italic 600 clamp(40px,6vw,72px)/1 "Alegreya Sans",sans-serif;margin:12px 0 18px}.eq sub{font-size:.5em}
@@ -211,7 +221,7 @@ button[aria-pressed=true]{background:#fff;color:var(--blue)}button.go{background
 
 <style>footer{background:var(--red);color:#fff;padding:clamp(32px,4vw,64px) max(5vw,16px)}footer>*{max-width:1240px;margin-inline:auto}footer h2{font-size:34px;margin-bottom:12px}footer p{margin-inline:auto;max-width:1240px}footer ul{columns:2 340px;gap:40px;padding:0;list-style:none;font-size:15px;line-height:1.4}footer li{break-inside:avoid;margin-bottom:8px}</style>
 <footer><h2>The paper</h2><p>Lucas Llach, “An Automatic Monetary Rule: Inflation Stabilization via CPI-Indexed Bonds.” Forthcoming, <i>Journal of Central Banking Theory and Practice</i>, January 2027. Contact: <a href="mailto:lllach@utdt.edu">lllach@utdt.edu</a></p>
-<h2 style="margin-top:28px">Photographs</h2><ul><li>Simon Newcomb: Harris &amp; Ewing / Library of Congress.</li><li>Irving Fisher: <i>American Economic Review</i>, photographer unknown.</li><li>John Maynard Keynes: photographer unknown.</li><li>Benjamin Graham: photographer unknown.</li><li>Frank Dunstone Graham: Dartmouth College yearbook, 1922, via Irwin Collier.</li><li>Friedrich Hayek: Mises Institute, via <a href="https://commons.wikimedia.org/wiki/File:Friedrich_Hayek_portrait.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. Coloured for this page; the coloured version is under the same licence.</li><li>Milton Friedman: photographer unknown.</li><li>Robert J. Barro: Harvard University.</li><li>Robert E. Hall: Stanford University / Hoover Institution.</li><li>Robert J. Shiller: Nobel Prize photo archive.</li></ul><p style="font-size:15px">The portraits of Newcomb, Fisher, Keynes, the two Grahams, Hayek and Friedman are black-and-white photographs. Their colour was added for this page. Frank Graham’s comes from a halftone print, which was also cleaned and given a plain background.</p><h2 style="margin-top:28px">References</h2><ul>
+<h2 style="margin-top:28px">Photographs</h2><ul><li>Alfred Marshall: Marshall Library of Economics, University of Cambridge, 1891.</li><li>Simon Newcomb: Harris &amp; Ewing / Library of Congress.</li><li>Irving Fisher: <i>American Economic Review</i>, photographer unknown.</li><li>John Maynard Keynes: photographer unknown.</li><li>Benjamin Graham: photographer unknown.</li><li>Frank Dunstone Graham: Dartmouth College yearbook, 1922, via Irwin Collier.</li><li>Friedrich Hayek: Mises Institute, via <a href="https://commons.wikimedia.org/wiki/File:Friedrich_Hayek_portrait.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. Coloured for this page; the coloured version is under the same licence.</li><li>Milton Friedman: photographer unknown.</li><li>Robert J. Barro: Harvard University.</li><li>Robert E. Hall: Stanford University / Hoover Institution.</li><li>Robert J. Shiller: Nobel Prize photo archive.</li></ul><p style="font-size:15px">The portraits of Marshall, Newcomb, Fisher, Keynes, the two Grahams, Hayek and Friedman are black-and-white photographs. Their colour was added for this page. Frank Graham’s comes from a halftone print, which was also cleaned and given a plain background.</p><h2 style="margin-top:28px">References</h2><ul>
 <li>Barro, R. J. (1979). Money and the price level under the gold standard. <i>Economic Journal</i>.</li>
 <li>Barthélemy, É. de, ed. (1883). <a href="http://elec.enc.sorbonne.fr/cartulaires/Montmartre/"><i>Recueil des chartes de l’abbaye royale de Montmartre</i></a>. Paris: H. Champion. Charters 30 and 31.</li>
 <li>Cipolla, C. M. (1956). <i>Money, Prices, and Civilization in the Mediterranean World</i>. Princeton University Press.</li>
@@ -230,7 +240,9 @@ button[aria-pressed=true]{background:#fff;color:var(--blue)}button.go{background
 <li>Hall, R. E. (1997). Irving Fisher’s self-stabilizing money. <i>AER</i>.</li>
 <li>Hall, R. E., and Reis, R. (2016). Achieving price stability by manipulating the central bank’s payment on reserves. NBER.</li>
 <li>Hayek, F. A. (1943). A commodity reserve currency. <i>Economic Journal</i>.</li>
+<li>Humphrey, T. M. (2004). <a href="https://www.richmondfed.org/~/media/richmondfedorg/publications/research/working_papers/2004/pdf/wp04-10.pdf">Alfred Marshall and the quantity theory of money</a>. Federal Reserve Bank of Richmond.</li>
 <li>Keynes, J. M. (1923). <a href="https://gutenberg.org/cache/epub/65278/pg65278-images.html"><i>A Tract on Monetary Reform</i></a>.</li>
+<li>Keynes, J. M. (1924). <a href="https://competitionandappropriation.econ.ucla.edu/wp-content/uploads/sites/95/2017/09/KeynesOnMarshall.pdf">Alfred Marshall, 1842–1924</a>. <i>Economic Journal</i>.</li>
 <li>Keynes, J. M. (1943). The objective of international price stability. <i>Economic Journal</i>.</li>
 <li>Marshall, A. (1887). Remedies for fluctuations of general prices. <i>Contemporary Review</i>.</li>
 <li>Newcomb, S. (1879). The standard of value. <i>North American Review</i>.</li>
@@ -264,6 +276,7 @@ $('cup').innerHTML=chalice;
 {const pol=(r,a)=>[300+r*Math.sin(a),300-r*Math.cos(a)];
 const em=[ // emblems in a 40-unit box centred on 0
  '<path d="M-14 12L-9 -8H9L14 12Z"/><circle cy="-13" r="5" fill="none" stroke-width="3" stroke="#ffd257"/>',
+ '<path d="M-20 12L-17 -10H-5L-2 12Z"/><path d="M2 12L5 -10H17L20 12Z" fill="#cfd6e4"/>',
  '<circle r="16"/><circle r="11" fill="none" stroke="#22338f" stroke-width="2"/>',
  '<path d="M-14 -12H14M-14 -4H14M-10 -12C8 -12 8 4 -10 4L6 17" fill="none" stroke="#ffd257" stroke-width="4"/>',
  '<path d="M0 17V-6M0 8C-14 6 -14 -4 -12 -8C-4 -6 0 0 0 8C0 0 4 -6 12 -8C14 -4 14 6 0 8M0 -4C-8 -8 -6 -16 0 -19C6 -16 8 -8 0 -4" stroke="#ffd257" stroke-width="2"/>',
@@ -272,16 +285,21 @@ const em=[ // emblems in a 40-unit box centred on 0
  '<path d="M13 -8A15 15 0 1 0 15 5" fill="none" stroke="#ffd257" stroke-width="4"/><path d="M19 -14L16 0L5 -7Z"/>',
  '<path d="M-18 -11H18V11H-18Z"/><circle r="6" fill="#22338f"/>',
  '<path d="M-18 0L0 -17L18 0H13V15H-13V0Z"/><path d="M-4 15V4H4V15" fill="#22338f"/>'];
-const it=[['marc','c. 1167','Abbeys'],['fisher','1913','Fisher'],['keynes','1923','Keynes'],['graham','1937–43','Grahams & Hayek'],['friedman','1951','Friedman'],['barro','1979','Barro'],['paradox','1993','Paradox'],['hall','1997','Hall'],['shiller','2009','Shiller']];
+const it=[['marc','c. 1167','Abbeys'],['marshall','1887','Marshall'],['fisher','1913','Fisher'],['keynes','1923','Keynes'],['graham','1937–43','Grahams & Hayek'],['friedman','1951','Friedman'],['barro','1979','Barro'],['paradox','1993','Paradox'],['hall','1997','Hall'],['shiller','2009','Shiller']];
 let o='<circle cx="300" cy="300" r="296" fill="#4a0713"/><circle cx="300" cy="300" r="284" fill="#c5284a"/>';
-it.forEach((_,i)=>{const a=(i+.5)*Math.PI*2/9,[x,y]=pol(262,a),[p,q]=pol(150,a),[m,n]=pol(268,a-.12),[k,l]=pol(268,a+.12);o+=`<path d="M${p} ${q}L${m} ${n}L${k} ${l}Z" fill="#ffb64d" stroke="#4a0713" stroke-width="6" stroke-linejoin="round"/>`});
-it.forEach(([id,y,n],i)=>{const [x,z]=pol(212,i*Math.PI*2/9);o+=`<a href="#${id}" aria-label="${n.replace('&','and')}, ${y}"><circle class="g" cx="${x}" cy="${z}" r="67" fill="${i%2?'#22338f':'#2c46b4'}" stroke="#4a0713" stroke-width="8"/><g transform="translate(${x},${z-(n.includes('&')?37:31)}) scale(${n.includes('&')?.78:.92})" fill="#ffd257" stroke-linecap="round">${em[i]}</g>${n.includes('&')?T(x,z+4,'Grahams',{a:'middle',s:22,w:700})+T(x,z+26,'&amp; Hayek',{a:'middle',s:22,w:700})+T(x,z+48,y,{a:'middle',s:20,c:'#cfe0ff'}):T(x,z+16,n,{a:'middle',s:25,w:700})+T(x,z+40,y,{a:'middle',s:22,c:'#cfe0ff'})}</a>`});
+it.forEach((_,i)=>{const a=(i+.5)*Math.PI*2/10,[x,y]=pol(262,a),[p,q]=pol(150,a),[m,n]=pol(268,a-.12),[k,l]=pol(268,a+.12);o+=`<path d="M${p} ${q}L${m} ${n}L${k} ${l}Z" fill="#ffb64d" stroke="#4a0713" stroke-width="6" stroke-linejoin="round"/>`});
+it.forEach(([id,y,n],i)=>{const [x,z]=pol(216,i*Math.PI*2/10);o+=`<a href="#${id}" aria-label="${n.replace('&','and')}, ${y}"><circle class="g" cx="${x}" cy="${z}" r="62" fill="${i%2?'#22338f':'#2c46b4'}" stroke="#4a0713" stroke-width="8"/><g transform="translate(${x},${z-(n.includes('&')?37:31)}) scale(${n.includes('&')?.78:.92})" fill="#ffd257" stroke-linecap="round">${em[i]}</g>${n.includes('&')?T(x,z+4,'Grahams',{a:'middle',s:22,w:700})+T(x,z+26,'&amp; Hayek',{a:'middle',s:22,w:700})+T(x,z+48,y,{a:'middle',s:20,c:'#cfe0ff'}):T(x,z+16,n,{a:'middle',s:24,w:700})+T(x,z+40,y,{a:'middle',s:22,c:'#cfe0ff'})}</a>`});
 o+=`<a href="#rule" aria-label="The indexed bond rule"><circle class="g" cx="300" cy="300" r="128" fill="#5f8fe8" stroke="#4a0713" stroke-width="10"/>${Array.from({length:18},(_,i)=>{const a=i*Math.PI/9,[x,y]=pol(122,a);return L(300,300,x,y,{c:'#d9e8ff',w:3,o:.55})}).join('')}<g transform="translate(207,190) scale(.62)">${chalice.replaceAll('au"','au2"').replaceAll('#au)','#au2)')}</g></a>`;
 $('rose').innerHTML=o}
 
 fig('f1',['c1'],(w,h)=>{const g=v('c1'),c=102*g,m=122.4,k=(w-8)/130;$('o1').textContent=f(g,2)+' g';
  const row=(y,t,x,c2)=>T(0,y,t)+R(0,y+10,x*k,46,c2)+T(x*k>90?x*k-8:x*k+8,y+40,f(x,0)+' g',{s:22,w:700,a:x*k>90?'end':'start',c:x*k>90?'#1b1522':W});
  return row(18,'Rent of 102 coins',c,S)+row(108,`Rent of half a mark (now ${Math.round(m/g)} coins)`,m,G)+L(m*k,28,m*k,170,{d:'4 4'})+T(m*k,192,'silver agreed',{a:'end'})});
+
+fig('f12',['c12','d12'],(w,h)=>{const a=v('c12'),b=v('d12'),sg=z=>(z>0?'+':z<0?'−':'')+Math.abs(z)+'%',q=z=>100/(1+z/100),pg=q(a),ps=q(b),pm=q((a+b)/2),k=(w-8)/172,m=Math.round(pm);$('o12').textContent=sg(a);$('p12').textContent=sg(b);
+ $('s12').textContent=a==b?(a?`Both metals moved together, so the pair does no better than one metal. Prices are at ${m}.`:'Nothing has changed. Prices stay at 100.'):`With the pair of bars prices go to ${m}, between ${Math.round(Math.min(pg,ps))} and ${Math.round(Math.max(pg,ps))}.`;
+ const row=(y,t,x,c)=>T(0,y,t)+R(0,y+8,x*k,38,c)+T(x*k-8,y+34,Math.round(x),{s:22,w:700,a:'end',c:'#1b1522'});
+ return L(100*k,24,100*k,222,{d:'4 4'})+row(18,'Gold',pg,G)+row(92,'Silver',ps,'#cfd6e4')+row(166,'Gold and silver together',pm,'#ffb64d')+T(100*k,242,'start = 100',{a:'middle',s:15})});
 
 fig('f2',['c2'],(w,h)=>{const p=v('c2'),g=23.22*p/100,r0=62,r=r0*Math.sqrt(p/100),a=w*.26,b=w*.72,y=120,k=Math.min(1,w/440);$('o2').textContent=p;
  const coin=(x,r,c)=>`<circle cx="${x+4}" cy="${y+6}" r="${r}" fill="#000" opacity=".25"/><circle cx="${x}" cy="${y}" r="${r}" fill="${c}"/><circle cx="${x}" cy="${y}" r="${r*.84}" fill="none" stroke="#a5670f" stroke-width="2"/>`+T(x,y+11*k,'$1',{s:34*k,w:700,a:'middle',c:'#5a3605'});
@@ -292,7 +310,7 @@ fig('f3',[],(w,h)=>{const X=['1919 average','1920 highest','1921 lowest','1922 a
  [60,80,100,120,140,160].forEach(q=>o+=L(30,y(q),w,y(q),{o:q==100?.8:.25})+T(24,y(q)+5,q,{a:'end',s:14}));
  X.forEach((t,i)=>{const[a,b]=t.split(' ');o+=T(x(i),h-26,a,{a:'middle',s:15})+T(x(i),h-8,b,{a:'middle',s:15})});
  D.forEach(([n,d,c,s])=>{o+=P(d.map((q,i)=>[x(i),y(q)]),c,n[0]=='I'?6:4,s);d.forEach((q,i)=>{if(i)o+=`<circle cx="${x(i)}" cy="${y(q)}" r="5" fill="${c}"/>`});});
- const lab=(i,q,t,c,dy,a='start',dx=10)=>T(x(i)+dx,y(q)+dy,t,{c,w:700,s:15,a,k:'#22338f'});
+ const lab=(i,q,t,c,dy,a='start',dx=10)=>T(x(i)+dx,y(q)+dy,t,{c,w:700,s:15,a,k:'#8f1228'});
  return o+lab(1,152,'Rupee in sterling 152',W,-8,'middle',0)+lab(1,129,'English prices 129',S,-6)+lab(1,112,'Indian prices 112',G,48,'middle',0)+lab(2,95,'95',G,-10,'middle',0)+lab(2,65,'65',S,20,'middle',0)+lab(2,72,'72',W,-10,'middle',0)+lab(3,90,'90',G,5)+lab(3,74,'74',W,-2)+lab(3,64,'64',S,10)});
 
 fig('f4',['c4'],(w,h)=>{const p=v('c4'),n=Math.round(12+(100-p)*.6),cw=Math.min(46,(w-20)/8-6),x0=(w-8*(cw+6))/2;$('o4').textContent=p;
@@ -315,7 +333,7 @@ fig('f7',['c7'],(w,h)=>{const n=v('c7'),x=i=>34+i*(w-34-60)/8,y=q=>h-34-q*(h-60)
  let o='';[0,1,2,3,4,5,6].forEach(q=>o+=L(30,y(q),w,y(q),{o:.25})+T(24,y(q)+5,q,{a:'end',s:14}));for(let i=0;i<=8;i++)o+=T(x(i),h-10,i,{a:'middle',s:14});
  const a=[],b=[];for(let i=0;i<=n;i++){a.push([x(i),y(1.25**i)]);b.push([x(i),y(i?1.25:1)])}
  o+=P(b,S)+P(a,G,5);a.forEach(q=>o+=`<circle cx="${q[0]}" cy="${q[1]}" r="6" fill="${G}"/>`);
- return o+T(x(n)+10,y(1.25**n)+(n<2?-10:5),(1.25**n).toFixed(2),{c:G,w:700,s:20})+T(x(n)+10,y(1.25)+20,n>1?'1.25':'',{c:S,w:700,s:18})+T(40,20,'Indirect convertibility',{c:G,w:700,k:'#22338f'})+T(210,20,'Fisher',{c:S,w:700,k:'#22338f'})});
+ return o+T(x(n)+10,y(1.25**n)+(n<2?-10:5),(1.25**n).toFixed(2),{c:G,w:700,s:20})+T(x(n)+10,y(1.25)+20,n>1?'1.25':'',{c:S,w:700,s:18})+T(40,20,'Indirect convertibility',{c:G,w:700,k:'#8f1228'})+T(210,20,'Fisher',{c:S,w:700,k:'#8f1228'})});
 
 fig('f8',['c8','d8'],(w,h)=>{const p=v('c8'),i=v('d8'),P1=100+p,r=(1+i/100)/(1+p/100)-1,pay=P1*r,b=w/3,y=q=>h-52-q*(h-90)/125;$('o8').textContent=p+'%';$('p8').textContent=i+'%';
  $('s8').textContent=`Real rate: ${(1+i/100).toFixed(2)} ÷ ${(1+p/100).toFixed(2)} − 1 = ${f(r*100,2)}%. Applied to a price level of ${P1}, the payment is $${f(pay,2)}`+(pay<0?', a charge to the holder.':'.');
